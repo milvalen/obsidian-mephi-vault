@@ -9,7 +9,7 @@ updated: 2026-11-19
 ---
 # Java NIO
 
-[Java Programming](java-programming.md) · [Networking](networking.md) · [Home](../../../../README.md)
+[Java Programming](java-programming.md) · [Networking](networking.md) · [Custom Exceptions](custom-exceptions.md) · [Home](../../../../README.md)
 
 ## Context and evidence
 

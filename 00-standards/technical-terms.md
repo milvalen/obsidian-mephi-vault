@@ -535,3 +535,10 @@ Python verb use: `display` means to present an object through an interactive out
 | redundant feature | Feature that another feature fully sets. Noun |
 | correlation | Number from −1 to 1 that measures a linear relation between two columns. Noun |
 | whisker | Line of a box plot that shows the range of values that are not outliers. Noun |
+
+## Java exception terms
+
+| Term | Meaning |
+| --- | --- |
+| Checked exception | An exception that the compiler requires the code to catch or declare if it can leave a method. |
+| Exception cause | The original throwable that caused a second exception. |

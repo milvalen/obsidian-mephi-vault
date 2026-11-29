@@ -33,6 +33,7 @@ The owner supplied an arrays lecture text on 2026-11-02 a strings lecture text o
 - [Java file streams](file-streams.md) — `FileInputStream` and `FileOutputStream`, character file streams, ZIP archives, `PrintStream` and `PrintWriter`.
 - [Java networking](networking.md) — TCP sockets, `Socket` and `ServerSocket`, and the Java 11 `HttpClient`.
 - [Java NIO](nio.md) — buffers, channels, selectors, the `java.nio.file` API, and async HTTP.
+- [Custom Exceptions](custom-exceptions.md) — checked exceptions, handlers, and causes.
 
 Use the [lecture template](../../../../90-templates/lecture.md) for actual lectures and the [concept template](../../../../90-templates/concept.md) for focused explanations.
 

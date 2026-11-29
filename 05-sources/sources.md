@@ -148,3 +148,7 @@ Owner-supplied networking unit text, received 2026-11-18. Author, module number,
 
 Owner-supplied NIO unit text, received 2026-11-19. Author, module number, and URL are unknown. The text has no images.
 [Summary](../02-programs/software-engineering/courses/java-programming/nio.md). The agent checks use the Java SE 17 API and a local HTTP server, opened on 2026-11-19.
+
+## Custom Exceptions lesson
+
+Owner-supplied lesson text, 2026-11-30. See the [lesson summary](../02-programs/software-engineering/courses/java-programming/custom-exceptions.md).
