@@ -46,3 +46,8 @@ The agent used OpenJDK 17.0.20.1 to check a custom checked exception with an I/O
 ## Reference
 
 - [Java Language Specification, Java SE 17, Chapter 11](https://docs.oracle.com/javase/specs/jls/se17/html/jls-11.html)
+
+## Owner attempts
+
+- Calculator Conundrum (Java), submitted in chat on 2026-11-30. The solution uses a switch statement and keeps the original arithmetic exception as the cause of the custom exception.
+- Agent check on Java 17. All 10 official Exercism tests passed locally.
