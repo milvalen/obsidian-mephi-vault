@@ -51,3 +51,16 @@ The agent used OpenJDK 17.0.20.1 to check a custom checked exception with an I/O
 
 - Calculator Conundrum (Java), submitted in chat on 2026-11-30. The solution uses a switch statement and keeps the original arithmetic exception as the cause of the custom exception.
 - Agent check on Java 17. All 10 official Exercism tests passed locally.
+
+## Return and exception order
+
+The owner supplied follow-up examples on 2026-11-30.
+
+- A return from `try` or `catch` runs `finally` before the method returns. If `finally` returns a value, that value replaces the pending return value.
+- If `finally` throws, that exception replaces the pending exception. A plain `finally` block does not add the earlier exception as a cause or a suppressed exception.
+- A successful call to `System.exit()` starts JVM shutdown without running the enclosing `finally` block.
+- Java runs the first matching handler for an exception. Put `FileNotFoundException` before its superclass `IOException`.
+
+Java 17 checks returned `3` from `finally`, caught the exception from `finally` with zero suppressed exceptions, and observed no output from the enclosing `finally` after a successful exit.
+
+[Java Language Specification, section 14.20.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-14.html#jls-14.20.2)
