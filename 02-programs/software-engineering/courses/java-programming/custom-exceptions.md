@@ -9,7 +9,7 @@ updated: 2026-11-30
 ---
 # Custom Exceptions
 
-[Java Programming](java-programming.md) · [Java NIO](nio.md) · [Home](../../../../README.md)
+[Java Programming](java-programming.md) · [Java NIO](nio.md) · [Java Stack Traces](stack-traces.md) · [Home](../../../../README.md)
 
 ## Context and evidence
 

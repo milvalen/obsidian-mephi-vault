@@ -542,3 +542,10 @@ Python verb use: `display` means to present an object through an interactive out
 | --- | --- |
 | Checked exception | An exception that the compiler requires the code to catch or declare if it can leave a method. |
 | Exception cause | The original throwable that caused a second exception. |
+
+## Java diagnostic terms
+
+| Term | Meaning |
+| --- | --- |
+| Stack frame | An entry for one method call on a thread stack. |
+| Thread dump | A record of thread states and stacks at a particular time. |

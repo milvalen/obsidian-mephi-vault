@@ -152,3 +152,7 @@ Owner-supplied NIO unit text, received 2026-11-19. Author, module number, and UR
 ## Custom Exceptions lesson
 
 Owner-supplied lesson text, 2026-11-30. See the [lesson summary](../02-programs/software-engineering/courses/java-programming/custom-exceptions.md).
+
+## Java Stack Traces lesson
+
+Owner-supplied lesson text. See the [lesson summary](../02-programs/software-engineering/courses/java-programming/stack-traces.md).

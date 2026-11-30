@@ -55,3 +55,5 @@ Link Java examples of object-oriented concepts to [Principles of Object-Oriented
 
 - What is the official course title and syllabus?
 - Which materials and assessment requirements apply?
+
+- [Java Stack Traces](stack-traces.md) · frames and causes.
