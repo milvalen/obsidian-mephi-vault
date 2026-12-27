@@ -23,3 +23,9 @@ The owner identified this course on 2026-12-27. The English title is a translati
 4. Scrum artifacts and events.
 5. DevOps culture and the CALMS model.
 6. Time to market and delivery metrics.
+
+## Testing module
+
+1. [The test pyramid and smoke tests](test-pyramid.md)
+
+The remaining lessons in the outline cover test architecture, code design for tests, static analysis and CI reports.

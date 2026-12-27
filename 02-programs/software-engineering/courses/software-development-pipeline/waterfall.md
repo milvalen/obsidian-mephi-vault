@@ -63,3 +63,5 @@ The [Agile principles](https://agilemanifesto.org/principles.html) recommend fre
 2. Which cost disappears when a supplier replaces physical discs with online delivery?
 3. Why can a system pass its tests and still fail users?
 4. Which assumption would you check first in each example above?
+
+Related lesson: [The test pyramid and smoke tests](test-pyramid.md).

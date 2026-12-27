@@ -559,3 +559,15 @@ Python verb use: `display` means to present an object through an interactive out
 | requirement | A condition or function that a system must satisfy. Noun |
 | feedback | Information that helps a team evaluate or change its work. Noun |
 | specification | A description of the required behavior or design of a system. Noun |
+
+## Software testing
+
+| Term | Meaning and form |
+| --- | --- |
+| continuous integration (CI) | Frequent integration of changes with automatic builds and tests. Noun |
+| test pyramid | A model with many small checks and fewer broad checks. Noun |
+| unit test | A check of one isolated unit of behavior. Noun |
+| integration test | A check of how components work together. Noun |
+| end-to-end test (E2E test) | A check of a complete workflow through a system. Noun |
+| smoke test | A quick check of critical functions before more tests. Noun |
+| static analysis | Examination of code without execution. Noun |

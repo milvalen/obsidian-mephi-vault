@@ -160,3 +160,7 @@ Owner-supplied lesson text. See the [lesson summary](../02-programs/software-eng
 ## Development methods lesson 1
 
 The owner supplied the lesson on 2026-12-27. The [study note](../02-programs/software-engineering/courses/software-development-pipeline/waterfall.md) covers the history of Waterfall and the cost of changes.
+
+## Testing module lesson 1
+
+The owner supplied the [test pyramid lesson](../02-programs/software-engineering/courses/software-development-pipeline/test-pyramid.md) and a five-lesson outline on 2026-12-27.
