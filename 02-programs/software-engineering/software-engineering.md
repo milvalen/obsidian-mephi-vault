@@ -25,6 +25,7 @@ Refer to the [course index](courses/courses.md).
 - [System Administration](courses/system-administration/system-administration.md)
 - [Principles of Object-Oriented Programming](courses/principles-of-object-oriented-programming/principles-of-object-oriented-programming.md)
 - [Fundamentals of the Software Development Pipeline](courses/software-development-pipeline/software-development-pipeline.md)
+- [Algorithms and Data Structures](courses/algorithms-and-data-structures/algorithms-and-data-structures.md)
 
 ## Graph group
 

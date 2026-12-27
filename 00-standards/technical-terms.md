@@ -571,3 +571,20 @@ Python verb use: `display` means to present an object through an interactive out
 | end-to-end test (E2E test) | A check of a complete workflow through a system. Noun |
 | smoke test | A quick check of critical functions before more tests. Noun |
 | static analysis | Examination of code without execution. Noun |
+
+## Algorithm analysis
+
+| Term | Meaning and form |
+| --- | --- |
+| algorithm | A finite procedure to solve a problem. Noun |
+| data structure | A way to organize data for access and modification. Noun |
+| input size | A measure of the input, such as the number of array elements. Noun |
+| time complexity | Growth of the work an algorithm does as input size increases. Noun |
+| asymptotic bound | A limit on growth for all sufficiently large inputs. Noun |
+| big O | An asymptotic upper bound. Noun |
+| big Omega | An asymptotic lower bound. Noun |
+| big Theta | A tight asymptotic bound. Noun |
+| pass | One traversal of the active part of an array. Noun |
+| swap | An exchange of values at two positions. Noun or verb |
+| bubble sort | A sort that compares adjacent elements and exchanges them when necessary. Noun |
+| selection sort | A sort that places an extreme remaining value in its final position on each pass. Noun |

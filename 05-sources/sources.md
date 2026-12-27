@@ -164,3 +164,8 @@ The owner supplied the lesson on 2026-12-27. The [study note](../02-programs/sof
 ## Testing module lesson 1
 
 The owner supplied the [test pyramid lesson](../02-programs/software-engineering/courses/software-development-pipeline/test-pyramid.md) and a five-lesson outline on 2026-12-27.
+
+## Algorithm analysis
+
+The owner supplied the [lecture on running time](../02-programs/software-engineering/courses/algorithms-and-data-structures/asymptotic-bounds.md) on 2026-12-27.
+The agent checked the operation counts with Java and the definitions against [OpenDSA](https://opendsa-server.cs.vt.edu/ODSA/Books/duke/cs201/spring-2025/MW/html/AnalLower.html).
