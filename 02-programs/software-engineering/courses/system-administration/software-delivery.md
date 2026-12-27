@@ -60,4 +60,4 @@ An archive does not supply the same dependency and removal data as a package. Fo
 
 Reference access limit: The request for the GNU tar manual page timed out on 2026-10-11. The note keeps the official reference link. The agent could not verify page access during this review.
 
-Related topic: [Waterfall and the cost of late feedback](../../../../03-concepts/waterfall.md).
+Related topic: [Waterfall and the cost of late feedback](../software-development-pipeline/waterfall.md).

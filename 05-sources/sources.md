@@ -159,4 +159,4 @@ Owner-supplied lesson text. See the [lesson summary](../02-programs/software-eng
 
 ## Development methods lesson 1
 
-The owner supplied the lesson on 2026-12-27. The [study note](../03-concepts/waterfall.md) covers the history of Waterfall and the cost of changes.
+The owner supplied the lesson on 2026-12-27. The [study note](../02-programs/software-engineering/courses/software-development-pipeline/waterfall.md) covers the history of Waterfall and the cost of changes.

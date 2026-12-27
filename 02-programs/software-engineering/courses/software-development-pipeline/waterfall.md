@@ -1,15 +1,17 @@
 ---
 title: "Waterfall and the cost of late feedback"
-type: concept
+type: lecture
+program: software-engineering
+course: Fundamentals of the Software Development Pipeline
 status: draft
 created: 2026-12-27
 updated: 2026-12-27
 ---
 # Waterfall and the cost of late feedback
 
-[Concepts](concepts.md) · [Software delivery](../02-programs/software-engineering/courses/system-administration/software-delivery.md) · [Lesson source](../05-sources/sources.md#development-methods-lesson-1)
+[Fundamentals of the Software Development Pipeline](software-development-pipeline.md) · [Software delivery](../system-administration/software-delivery.md) · [Lesson source](../../../../05-sources/sources.md#development-methods-lesson-1)
 
-The owner supplied lesson 1 and an outline of five more lessons. The course title and lecture date are unknown.
+The owner supplied lesson 1 and an outline of five more lessons. The lecture date is unknown.
 
 ## Why teams used Waterfall
 

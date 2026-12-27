@@ -4,7 +4,7 @@ type: program
 program: software-engineering
 status: draft
 created: 2026-10-11
-updated: 2026-10-11
+updated: 2026-12-27
 ---
 # Master's in Software Engineering
 
@@ -17,13 +17,14 @@ The start date and official syllabus remain unknown.
 
 ## Courses
 
-The owner confirmed that all four existing subjects belong to this program.
+The owner confirmed that the listed subjects belong to this program.
 Refer to the [course index](courses/courses.md).
 
 - [Foundations of Mathematics](courses/foundations-of-mathematics/foundations-of-mathematics.md)
 - [Java Programming](courses/java-programming/java-programming.md)
 - [System Administration](courses/system-administration/system-administration.md)
 - [Principles of Object-Oriented Programming](courses/principles-of-object-oriented-programming/principles-of-object-oriented-programming.md)
+- [Fundamentals of the Software Development Pipeline](courses/software-development-pipeline/software-development-pipeline.md)
 
 ## Graph group
 
