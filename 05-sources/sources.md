@@ -156,3 +156,7 @@ Owner-supplied lesson text, 2026-11-30. See the [lesson summary](../02-programs/
 ## Java Stack Traces lesson
 
 Owner-supplied lesson text. See the [lesson summary](../02-programs/software-engineering/courses/java-programming/stack-traces.md).
+
+## Development methods lesson 1
+
+The owner supplied the lesson on 2026-12-27. The [study note](../03-concepts/waterfall.md) covers the history of Waterfall and the cost of changes.

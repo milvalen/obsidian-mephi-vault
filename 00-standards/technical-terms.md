@@ -549,3 +549,13 @@ Python verb use: `display` means to present an object through an interactive out
 | --- | --- |
 | Stack frame | An entry for one method call on a thread stack. |
 | Thread dump | A record of thread states and stacks at a particular time. |
+
+## Software development methods
+
+| Term | Meaning and form |
+| --- | --- |
+| Waterfall | A model that arranges development phases in sequence. Noun |
+| Agile | A set of values and principles for software development that emphasize feedback and adaptation. Proper name |
+| requirement | A condition or function that a system must satisfy. Noun |
+| feedback | Information that helps a team evaluate or change its work. Noun |
+| specification | A description of the required behavior or design of a system. Noun |
